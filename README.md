@@ -1,5 +1,6 @@
 # Screenshot Mapper
 <a href="https://github.com/vm2st/screenshot-mapper/blob/main/README.ru.md">🇷🇺RU</a>
+
 Screenshot Mapper is an Android app that converts the current visible Android UI into a black-and-white wireframe map. It uses an Accessibility Service to read on-screen UI element bounds and labels, then renders them as rectangles or circles in a generated PNG image.
 
 The app is designed for UI analysis, layout inspection, accessibility research, and quick visual documentation of app screens.
