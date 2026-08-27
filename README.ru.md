@@ -1,4 +1,5 @@
 # Screenshot Mapper
+<a href="https://github.com/vm2st/screenshot-mapper/blob/main/README.md">🇬🇧EN</a>
 
 Screenshot Mapper — Android-приложение, которое превращает текущий видимый интерфейс Android в чёрно-белую wireframe-схему. Приложение использует Accessibility Service, считывает границы и подписи UI-элементов на экране, а затем рисует их как прямоугольники или круги в PNG-изображении.
 
