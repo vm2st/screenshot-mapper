@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Screenshot Mapper</string>
+    <string name="accessibility_service_description">Reads visible UI elements to generate a black and white wireframe.</string>
+    <string name="capture_screen">Capture screen</string>
+    <string name="open_accessibility_settings">Accessibility service</string>
+    <string name="accessibility_enabled">Accessibility service is enabled</string>
+    <string name="accessibility_disabled">Accessibility service is disabled</string>
+    <string name="enable_accessibility_first">Enable the accessibility service first</string>
+    <string name="empty_tree">No accessibility nodes found</string>
+    <string name="capture_failed">Capture failed</string>
+    <string name="capture_complete">Wireframe created: %1$d nodes</string>
+    <string name="wireframe_preview">Wireframe preview</string>
+    <string name="recent_wireframes">Recent wireframes</string>
+    <string name="recent_item">%1$d. %2$s</string>
+    <string name="share_latest">Share</string>
+    <string name="no_wireframe_yet">No wireframe yet</string>
+    <string name="quick_capture_title">Screenshot Mapper capture</string>
+    <string name="quick_capture_text">Tap to capture the current app wireframe</string>
+    <string name="quick_capture_channel">Screen captures</string>
+    <string name="overlay_capture">Map</string>
+    <string name="capture_saved">Wireframe saved</string>
+    <string name="tap_to_share">Tap to share the generated image</string>
+    <string name="enable_notification">Notify</string>
+    <string name="notification_hint">After enabling accessibility, quick capture notification appears automatically</string>
+    <string name="quick_controls">Floating button and notification</string>
+    <string name="quick_controls_on">Quick capture enabled</string>
+    <string name="quick_controls_off">Quick capture disabled</string>
+</resources>

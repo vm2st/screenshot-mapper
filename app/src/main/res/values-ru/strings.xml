@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Screenshot Mapper</string>
+    <string name="accessibility_service_description">Считывает видимые UI-элементы и создаёт чёрно-белую схему экрана.</string>
+    <string name="capture_screen">Захватить экран</string>
+    <string name="open_accessibility_settings">Сервис доступности</string>
+    <string name="accessibility_enabled">Сервис доступности включён</string>
+    <string name="accessibility_disabled">Сервис доступности выключен</string>
+    <string name="enable_accessibility_first">Сначала включите сервис доступности</string>
+    <string name="empty_tree">Узлы доступности не найдены</string>
+    <string name="capture_failed">Не удалось выполнить захват</string>
+    <string name="capture_complete">Схема создана: %1$d узлов</string>
+    <string name="wireframe_preview">Предпросмотр схемы</string>
+    <string name="recent_wireframes">Последние схемы</string>
+    <string name="recent_item">%1$d. %2$s</string>
+    <string name="share_latest">Поделиться</string>
+    <string name="no_wireframe_yet">Схема ещё не создана</string>
+    <string name="quick_capture_title">Быстрый захват Screenshot Mapper</string>
+    <string name="quick_capture_text">Нажмите, чтобы создать схему текущего приложения</string>
+    <string name="quick_capture_channel">Захват экрана</string>
+    <string name="overlay_capture">Схема</string>
+    <string name="capture_saved">Схема сохранена</string>
+    <string name="tap_to_share">Нажмите, чтобы поделиться изображением</string>
+    <string name="enable_notification">Уведомл.</string>
+    <string name="notification_hint">После включения доступности уведомление быстрого захвата появится автоматически</string>
+    <string name="quick_controls">Плавающая кнопка и уведомление</string>
+    <string name="quick_controls_on">Быстрый захват включён</string>
+    <string name="quick_controls_off">Быстрый захват выключен</string>
+</resources>

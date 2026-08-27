@@ -1,0 +1,10 @@
+<resources>
+    <color name="primary">#455A64</color>
+    <color name="primary_dark">#263238</color>
+    <color name="secondary">#607D8B</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="button_text">#FFFFFFFF</color>
+    <color name="outline_button_text">#263238</color>
+    <color name="preview_background">#FFECEFF1</color>
+</resources>
